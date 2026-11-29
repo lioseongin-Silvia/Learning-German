@@ -47,3 +47,27 @@ Learn how to greet people in German.
 ---
 
 Keep practising every day!
+---
+
+## Lesson 2: Introducing Yourself
+
+Learn how to introduce yourself in German.
+
+### Vocabulary
+
+| German | English | 中文 |
+| --- | --- | --- |
+| Ich heiße ... | My name is ... | 我的名字是…… |
+| Ich komme aus ... | I come from ... | 我來自…… |
+| Wie heißt du? | What is your name? | 你叫甚麼名字？ |
+| Freut mich! | Nice to meet you! | 很高興認識你！ |
+
+### Example Conversation
+
+**Anna:** Hallo! Wie heißt du?
+
+**Ben:** Ich heiße Ben.
+
+**Anna:** Freut mich!
+
+**Ben:** Freut mich auch!
