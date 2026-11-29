@@ -28,3 +28,4 @@
 * [Time Tracking](/Time_Tracking/README)
 * [Verbs](/Verbs/Present_Tense/README)
 * [Author](https://github.com/omurbekjk)
+- [Daily Practice](Daily_Practice/README.md)

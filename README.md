@@ -33,3 +33,15 @@ Please read the [contributing guidelines](contributing.md) if you wish to contri
 * [Statements](https://github.com/DipanshKhandelwal/Learning-German/tree/master/Statements)
 * [Time Tracking](https://github.com/DipanshKhandelwal/Learning-German/tree/master/Time%20Tracking) :clock1: :clock3:
 * [Verbs](https://github.com/DipanshKhandelwal/Learning-German/tree/master/Verbs/Present%20Tense)
+---
+
+## My Learning Journey
+
+Welcome to my German learning website.
+
+### Learning Objectives
+
+- Learn basic German vocabulary.
+- Practise everyday conversations.
+- Explore interactive language learning.
+- Develop my own learning website.
